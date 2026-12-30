@@ -48,7 +48,7 @@ A basic feedback form built using Flask.
 
 ```bash
 # clone the repository
-git clone https://github.com/anujsinha1429/FLASK_PROJECT.git
+git clone https://github.com/anujsinha1129/FLASK_PROJECT.git
 
 # move into project folder
 cd FLASK_PROJECT
